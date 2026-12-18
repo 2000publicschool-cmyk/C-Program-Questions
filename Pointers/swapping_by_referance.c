@@ -1,7 +1,6 @@
 #include <stdio.h>
 #include <conio.h>
 
-
 void main()
 {
     int a, b;
@@ -14,7 +13,7 @@ void main()
     printf("after swap number is a=%d,b=%d\n", a, b);
 }
 
-swap(int *, int *);
+// swap(int *, int *);
 swap(int *a, int *b)
 {
     int c;
